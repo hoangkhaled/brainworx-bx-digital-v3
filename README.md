@@ -123,3 +123,4 @@ Presets live in the Brainworx preset directory created during install, and the p
 Brainworx and Bx Digital are trademarks of Brainworx Music and Media GmbH. Windows is a trademark of Microsoft Corporation. Plugin format support and host behavior depend on the DAW in use.
 
 <!-- m:46459bd1f6 -->
+
